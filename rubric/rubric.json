@@ -1,0 +1,256 @@
+{
+  "id": "aervane-k65-rubric",
+  "version": "1.0",
+  "title": "AERVANE K65 — 产品展示 · Visual Coding 3D 场景 · 困难",
+  "scoring": "32 条全部为是/否判定；任一条为否即不通过。自动项以 reference 的 verify 结果为准，视觉复核项需验收人查看 inputs/reference 截图并填写是/否；不允许部分得分。",
+  "groups": [
+    {
+      "id": "P",
+      "name": "来源、包装与权利",
+      "items": [
+        {
+          "id": "P1",
+          "title": "四部分齐全且同仓",
+          "condition": "同一仓库/目录内存在：原始需求（含三轮演进）、输入素材（设计稿+数据+参考帧）、可运行参考成品与构建说明、验收 rubric；README 用路径表逐项索引。",
+          "method": "检查 brief/、inputs/、reference/、rubric/ 与 README 路径表；目录内不得只有截图或只有说明。",
+          "evidence": "README.md；brief/original-request.md；inputs/README.md；reference/README.md；rubric/acceptance.md"
+        },
+        {
+          "id": "P2",
+          "title": "授权覆盖训练、评测、改写与再分发",
+          "condition": "代码 MIT；题目文本、设计稿、数据、参考帧、rubric 为 CC BY 4.0；AUTHORIZATION.md 明确许可复制、AI 模型训练、评测、修改与再分发；无 NC/ND/NoAI 条款。",
+          "method": "逐文件核对 LICENSE、LICENSE-ASSETS.md、AUTHORIZATION.md、THIRD_PARTY_NOTICES.md。",
+          "evidence": "LICENSE；LICENSE-ASSETS.md；AUTHORIZATION.md；THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "id": "P3",
+          "title": "无受限内容与外部素材",
+          "condition": "无真实品牌/型号/商标、无真实客户或个人信息、无生产数据、无有效凭证；三维几何、图例、纹理、徽标全部由代码生成；不含外部图片、模型、音频或字体文件。",
+          "method": "仓库清单与关键字检索；检查 inputs/reference 与 dist 的请求；确认产品为虚构概念产品。",
+          "evidence": "inputs/data/product.json 的 disclosure；docs/provenance.md；verify 的同源请求检查"
+        },
+        {
+          "id": "P4",
+          "title": "来源如实披露",
+          "condition": "README、SOURCES_AND_LICENSES.md 与 docs/provenance.md 明确说明：原创合成题面，AI 代理实际制作，品牌与产品为虚构；不声称真实委托、具名从业者、真实客户或已获验收。",
+          "method": "阅读三份来源文档；核对无“真实委托脱敏”“人类设计师制作”等反向陈述。",
+          "evidence": "SOURCES_AND_LICENSES.md；docs/provenance.md；README.md"
+        },
+        {
+          "id": "P5",
+          "title": "输入确定性与离线运行",
+          "condition": "inputs/data 为唯一数据源；reference/public/data 与其逐字节一致；inputs/SHA256SUMS 校验通过；依赖锁文件随仓；页面运行时不访问外网。",
+          "method": "运行 reference 的 verify：哈希、字节比较、浏览器请求日志；npm/pnpm lockfile 存在。",
+          "evidence": "inputs/SHA256SUMS；reference/pnpm-lock.yaml；docs/evidence/verify.json"
+        },
+        {
+          "id": "P6",
+          "title": "场景、题型与去重",
+          "condition": "本题为「产品展示 · Visual Coding 3D 场景 · 困难」，主题是虚构紧凑型机械键盘 K65；不与其他单共用产品、数据、模型、截图或题面；不属于建筑漫游、数据可视化、抽象几何或已存在品牌。",
+          "method": "核对 brief 场景与题型；检索仓库内素材指纹；与团队公开的 3D 题包（建筑漫游、展厅、抽象几何、地形等）对比主题与几何/数据来源。",
+          "evidence": "brief/original-request.md；docs/dedup.md；inputs/SHA256SUMS"
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "name": "视觉",
+      "items": [
+        {
+          "id": "V1",
+          "title": "1440×900 默认构图",
+          "condition": "默认状态（graphite / aster / 合拢 / 无标注）下产品投影完整落在舞台内，左右留白 ≥24 px，产品宽度占舞台宽度 82%–96%，标题不覆盖产品。",
+          "method": "运行 verify 读取 window.__AERVANE__.bounds() 与 stage 尺寸；对照 inputs/reference/hero-1440x900.png。",
+          "evidence": "inputs/reference/hero-1440x900.png；docs/evidence/verify.json"
+        },
+        {
+          "id": "V2",
+          "title": "键位与图例完整",
+          "condition": "默认状态恰好渲染 68 个键帽与 67 个非空图例；行列与 layout.json 一致，无缺键、重叠或明显错位。",
+          "method": "verify 读取 stats().keyCount / legendCount；对照输入图与截图检查空格、ESC/ENTER、修饰键区。",
+          "evidence": "inputs/design/blueprint-top.svg；inputs/reference/hero-1440x900.png；verify stats"
+        },
+        {
+          "id": "V3",
+          "title": "三套配色与轴体颜色",
+          "condition": "三种配色的 case/keycap/modifier/accent 与 product.json 完全一致；切换轴体后 stem 颜色相应变化；三张配色截图与一张 SUMMIT 截图可见差异。",
+          "method": "verify 逐个切换并比对 stats().palette 与数据；视觉复核截图。",
+          "evidence": "inputs/reference/hero-1440x900.png；inputs/reference/lunar-1440x900.png；inputs/reference/abyss-1440x900.png；verify.json"
+        },
+        {
+          "id": "V4",
+          "title": "解剖视图构图与层序",
+          "condition": "t=1 时 7 层按 bottom→keycaps 分离；偏移为 0 / 0.38 / 0.58 / 0.78 / 1.15 / 1.75 / 2.45 u；产品完整在舞台内、左右留白 ≥16 px；大字标题不遮挡模型。",
+          "method": "verify 读取 stats().layerY 与 bounds()；对照 inputs/reference/exploded-1440x900.png。",
+          "evidence": "inputs/reference/exploded-1440x900.png；inputs/design/exploded-stack.svg；verify.json"
+        },
+        {
+          "id": "V5",
+          "title": "图例可读性",
+          "condition": "1440×900 默认状态下至少 10 个图例（含 ESC、ENTER、SHIFT）在 1:1 截图可辨认；文字方向正确，无镜像或上下颠倒。",
+          "method": "人工查看 inputs/reference/hero-1440x900.png；必要时放大键帽区。",
+          "evidence": "inputs/reference/hero-1440x900.png"
+        },
+        {
+          "id": "V6",
+          "title": "材质、光照与表面质量",
+          "condition": "外壳呈阳极氧化铝的金属高光；键帽为哑光 PBT；Gasket 为橙色硅胶；轴体与 PCB 在解剖状态可分辨；有接触阴影；参考帧中无可见 z-fighting、破面或明显锯齿。",
+          "method": "人工查看 hero 与 exploded 截图；若加热材质，以是否仍能区分五类材质为准。",
+          "evidence": "inputs/reference/hero-1440x900.png；inputs/reference/exploded-1440x900.png"
+        },
+        {
+          "id": "V7",
+          "title": "390×844 移动端",
+          "condition": "390×844 下无横向滚动；舞台、产品、配色/轴体/解剖/标注控件与底部按钮可达；产品完整落在舞台内；标题不遮挡；面板可纵向滚动。",
+          "method": "verify 设置 390×844，检查 scrollWidth、bounds、按钮可见性；对照 inputs/reference/mobile-390x844.png。",
+          "evidence": "inputs/reference/mobile-390x844.png；verify.json"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "功能",
+      "items": [
+        {
+          "id": "F1",
+          "title": "旋转、缩放与复位",
+          "condition": "拖动 ≥120 px 使方位角变化 ≥0.2 rad；滚轮使相机距离变化 ≥8%；双击恢复默认方向与距离（误差 ≤2%）；平移禁用。",
+          "method": "Playwright 真实鼠标拖动/滚轮/双击，读取 stats().camera；确认 controls.enablePan=false。",
+          "evidence": "docs/evidence/verify.json 的 orbit 检查"
+        },
+        {
+          "id": "F2",
+          "title": "配色切换",
+          "condition": "三个配色 radio 均可操作；点击后 state、scene palette、URL 与 checked 状态同步；任意时刻仅一个配色被选中。",
+          "method": "依次点击 label/radio；比对 state().colorway、stats().palette 与 URL 参数。",
+          "evidence": "docs/evidence/verify.json；URL 示例"
+        },
+        {
+          "id": "F3",
+          "title": "轴体切换与价格",
+          "condition": "ASTER 显示 ¥1,299，SUMMIT 显示 ¥1,399；价格同时出现在 DOM 与 state().price；stem 颜色为对应轴体颜色；轴体说明随选择变化。",
+          "method": "点击两个轴体选项；读取 #price、state().price、stats().palette.stem、#switch-desc。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "F4",
+          "title": "解剖视图切换",
+          "condition": "解剖按钮在 0↔1 间切换；t=1 时七层偏移精确；t=0 全部归零；aria-pressed、按钮文案与 URL 同步；动画最终到位（减少动效时立即到位）。",
+          "method": "点击 #explode；轮询 stats().explodeT 与 layerY；再次点击验证归零。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "F5",
+          "title": "结构标注",
+          "condition": "4 个模型 pin 与 4 个面板 chip 均可点击；展示对应 title/body/index；再点或关闭/Esc 可隐藏；激活态在 pin、chip 与 detail 间同步；pin 不越出舞台。",
+          "method": "点击 gasket 的 pin 与 chip；读取 #detail 可见性与文本；点击关闭；检查 active 类。",
+          "evidence": "docs/evidence/verify.json；inputs/reference/exploded-1440x900.png"
+        },
+        {
+          "id": "F6",
+          "title": "URL 状态往返",
+          "condition": "打开 ?color=abyss&switch=summit&exploded=1&hotspot=switch 后状态与 URL 一致；刷新保持；非法 color/switch/exploded/hotspot 回退默认且不报错。",
+          "method": "带参数 goto、reload；读取 state 与 location.search；再访问非法参数组合。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "F7",
+          "title": "键盘快捷键",
+          "condition": "1/2/3 切换配色，E 切换解剖，R 复位，Esc 关闭标注；带 Ctrl/Alt/Meta 或在输入控件聚焦时不触发。",
+          "method": "Playwright keyboard.press；读取 state 与 camera；聚焦 radio 后按 E 验证不触发。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "F8",
+          "title": "复制配置链接",
+          "condition": "复制按钮把当前完整 URL（含状态参数）写入剪贴板；成功后按钮显示「已复制」约 1.8 s；失败显示「复制失败」且无未捕获异常。",
+          "method": "授予 clipboard 权限，点击 #copy，读取 navigator.clipboard.readText 与按钮文本。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "F9",
+          "title": "可访问性与减少动效",
+          "condition": "fieldset/legend 与原生 radio 语义；按钮 aria-pressed；价格 aria-live；可见 focus；所有控件有可读标签；prefers-reduced-motion 下解剖立即到位、无过渡；无键盘陷阱。",
+          "method": "DOM/axe 式人工审查 + Playwright 键盘遍历；emulate reducedMotion 并点击解剖。",
+          "evidence": "docs/evidence/verify.json；reference/index.html"
+        },
+        {
+          "id": "F10",
+          "title": "WebGL2 退化路径",
+          "condition": "禁用 WebGL2 时显示可读的 fallback 提示；面板价格/配色/轴体仍能操作并更新 URL；页面不崩溃。",
+          "method": "Playwright 注入脚本使 webgl/webgl2 的 getContext 返回 null，重载后检查 #fallback、state、#price。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "F11",
+          "title": "无外部请求与运行时错误",
+          "condition": "运行时只有同源静态资源与 data/*.json 请求；无 console error、无 pageerror；不写 cookie/localStorage；无 Service Worker。",
+          "method": "verify 监听 request/console/pageerror；检查 document.cookie、localStorage.length、navigator.serviceWorker。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "F12",
+          "title": "数据驱动而非硬编码",
+          "condition": "把 product.json 的 basePrice 改为 1500（不改代码）后重载，页面显示 ¥1,500；修改配色 hex 或轴体价格也应生效。",
+          "method": "verify 用 Playwright route 替换 /data/product.json 后重载，读取 #price 与 state().price。",
+          "evidence": "docs/evidence/verify.json"
+        }
+      ]
+    },
+    {
+      "id": "Q",
+      "name": "定量结果",
+      "items": [
+        {
+          "id": "Q1",
+          "title": "单元测试",
+          "condition": "reference 的 pnpm test 全部通过（当前 19 项：数据/配置/布局）。",
+          "method": "pnpm test；结果写入 docs/evidence/unit-tests.txt。",
+          "evidence": "docs/evidence/unit-tests.txt；docs/evidence/verify.json"
+        },
+        {
+          "id": "Q2",
+          "title": "构建与包体",
+          "condition": "pnpm build 成功；dist 的 JS gzip ≤180 KB，CSS gzip ≤8 KB。",
+          "method": "读取 dist/assets/*.js、*.css 并 gzip 后计量；记录构建日志。",
+          "evidence": "docs/evidence/build.txt；docs/evidence/verify.json"
+        },
+        {
+          "id": "Q3",
+          "title": "数量",
+          "condition": "68 个键帽、67 个 legend、7 个层、4 个 hotspot、3 个配色、2 个轴体；与输入数据一致。",
+          "method": "verify 读取 stats 与 product.json/layout.json。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "Q4",
+          "title": "渲染开销",
+          "condition": "默认 1440×900：draw calls ≤30、triangles ≤260,000；无每帧新建几何体/材质。",
+          "method": "verify 读取 renderer.info.render 与 memory；用 frame 计数确认对象数稳定。",
+          "evidence": "docs/evidence/verify.json"
+        },
+        {
+          "id": "Q5",
+          "title": "层偏移精确",
+          "condition": "t=1 时七层偏移严格等于 [0, 0.38, 0.58, 0.78, 1.15, 1.75, 2.45] u；t=0 时全为 0。",
+          "method": "verify 读取 stats().layerY；对照 inputs/data/layers.json。",
+          "evidence": "docs/evidence/verify.json；inputs/data/layers.json"
+        },
+        {
+          "id": "Q6",
+          "title": "布局几何",
+          "condition": "5 行均恰好 16u；68 键；键帽间隙 0.14u；无重叠；空格 7u；ESC/ENTER 为强调键。",
+          "method": "pnpm test 的 data/layout 测试；对照 inputs/design/blueprint-top.svg。",
+          "evidence": "docs/evidence/unit-tests.txt；inputs/data/layout.json"
+        },
+        {
+          "id": "Q7",
+          "title": "干净环境可复现",
+          "condition": "删除 node_modules 与 dist 的干净副本中，pnpm install --frozen-lockfile、pnpm build、pnpm test、pnpm verify 均成功；运行时 0 外网请求。",
+          "method": "按 docs/clean-run.md 执行并记录日志；verify 的无外网请求项同时通过。",
+          "evidence": "docs/evidence/clean-run.txt；docs/clean-run.md"
+        }
+      ]
+    }
+  ]
+}

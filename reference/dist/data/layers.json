@@ -1,0 +1,42 @@
+{
+  "unit": "u",
+  "t0": 0,
+  "t1": 1,
+  "layers": [
+    {
+      "id": "bottom",
+      "label": "下壳",
+      "offset": 0
+    },
+    {
+      "id": "pcb",
+      "label": "PCB",
+      "offset": 0.38
+    },
+    {
+      "id": "plate",
+      "label": "定位板",
+      "offset": 0.58
+    },
+    {
+      "id": "gasket",
+      "label": "Gasket",
+      "offset": 0.78
+    },
+    {
+      "id": "switches",
+      "label": "轴体",
+      "offset": 1.15
+    },
+    {
+      "id": "case",
+      "label": "上壳",
+      "offset": 1.75
+    },
+    {
+      "id": "keycaps",
+      "label": "键帽",
+      "offset": 2.45
+    }
+  ]
+}

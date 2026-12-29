@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0b0d" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0b0d'/%3E%3Cpath d='M8 24V8h4v6.6L18.2 8H23l-7 8 7.4 8H18l-6-6.8V24H8z' fill='%23e2683c'/%3E%3C/svg%3E" />
+    <title>AERVANE K65 — 65% 铝合金机械键盘</title>
+    <meta
+      name="description"
+      content="AERVANE K65 概念产品的三维展示：68 键、CNC 铝壳、Gasket 结构、分层爆炸视图与配置器。虚构概念产品，非在售商品。"
+    />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <main class="stage" id="stage">
+        <canvas
+          id="scene"
+          class="scene"
+          role="img"
+          aria-label="AERVANE K65 三维产品模型；可拖动旋转、滚轮缩放，双击复位"
+        ></canvas>
+        <div class="stage-vignette" aria-hidden="true"></div>
+
+        <header class="topbar">
+          <div class="brand">AERVANE</div>
+          <div class="topmeta" aria-hidden="true">
+            <span>OBJECT 065</span>
+            <span>CONCEPT / 2026</span>
+          </div>
+        </header>
+
+        <div class="hero">
+          <div class="hero-kicker">COMPACT / ALUMINUM / 68 KEYS</div>
+          <h1 class="hero-title">K65</h1>
+          <p class="hero-sub">65% 铝合金机械键盘</p>
+        </div>
+
+        <div id="hotspots" class="hotspots" aria-label="结构标注"></div>
+
+        <div id="detail" class="detail" hidden>
+          <button id="detail-close" class="detail-close" type="button" aria-label="关闭标注">
+            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+              <path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.2" fill="none" />
+            </svg>
+          </button>
+          <p class="detail-index" id="detail-index">01 / CASE</p>
+          <h2 id="detail-title">CNC 一体铝壳</h2>
+          <p id="detail-body"></p>
+        </div>
+
+        <div class="stage-foot">
+          <p class="hint">拖动旋转 · 滚轮缩放 · 双击复位 · 1/2/3 配色 · E 解剖</p>
+          <p class="dims">320 × 111 × 28 mm · 780 g</p>
+        </div>
+
+        <div id="fallback" class="fallback" hidden>
+          <p class="fallback-kicker">WEBGL2 UNAVAILABLE</p>
+          <h2>三维视图无法在此环境启动</h2>
+          <p>
+            当前浏览器或设备没有可用的 WebGL2 上下文。页面右侧的配色、轴体、价格与规格仍可读取；
+            请在支持 WebGL2 的桌面或移动浏览器中打开以获得完整的三维交互。
+          </p>
+        </div>
+
+        <div id="loading" class="loading" aria-live="polite">
+          <span class="loading-mark" aria-hidden="true"></span>
+          <span>正在组装 K65</span>
+        </div>
+      </main>
+
+      <aside class="panel" aria-label="K65 配置与规格">
+        <div class="panel-head">
+          <p class="eyebrow">AERVANE K65 / CONCEPT 065</p>
+          <h2 class="panel-title">68 个按键，收进一块铝。</h2>
+          <p class="lede">
+            65% 紧凑布局，CNC 6063 铝壳与 Gasket 悬浮内胆。三种阳极配色、两颗线性或段落轴体；
+            转动它，拆开它，再决定你的版本。
+          </p>
+          <div class="price-row">
+            <span class="price" id="price" aria-live="polite">¥1,299</span>
+            <span class="price-note">概念定价 · 含税</span>
+          </div>
+        </div>
+
+        <fieldset class="group">
+          <legend>配色 <span>COLORWAY</span></legend>
+          <div id="colorways" class="chips three"></div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>轴体 <span>SWITCH</span></legend>
+          <div id="switches" class="chips two"></div>
+          <p id="switch-desc" class="micro" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="group">
+          <div class="group-head">
+            <h2>结构 <span>STRUCTURE</span></h2>
+            <button id="explode" class="toggle" type="button" aria-pressed="false" aria-keyshortcuts="E">
+              解剖视图
+            </button>
+          </div>
+          <div id="hotspot-list" class="hotspot-list"></div>
+        </div>
+
+        <div class="group specs">
+          <h2>规格 <span>SPEC</span></h2>
+          <dl id="specs"></dl>
+        </div>
+
+        <div class="panel-foot">
+          <div class="foot-actions">
+            <button id="copy" class="button" type="button">复制配置链接</button>
+            <button id="reset" class="button ghost" type="button" aria-keyshortcuts="R">重置视角</button>
+          </div>
+          <p class="disclosure">
+            虚构概念产品，非在售商品。品牌、型号、价格与参数均为本题原创设定；页面与模型由代码程序化生成。
+          </p>        </div>
+      </aside>
+    </div>
+
+    <noscript>
+      <p style="padding: 24px">此页面需要 JavaScript 与 WebGL2 才能呈现三维产品。</p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

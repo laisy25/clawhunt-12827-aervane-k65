@@ -1,0 +1,31 @@
+{
+  "name": "aervane-k65-reference",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AERVANE K65 — Visual Coding 3D product-showcase reference implementation (original, AI-authored; fictional concept product).",
+  "license": "MIT",
+  "scripts": {
+    "sync:data": "node scripts/sync-data.mjs",
+    "dev": "node scripts/sync-data.mjs && vite",
+    "build": "node scripts/sync-data.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/sync-data.mjs && vitest run",
+    "serve": "node scripts/serve.mjs 4173",
+    "smoke": "node scripts/smoke.mjs",
+    "verify": "node scripts/verify.mjs",
+    "capture": "node scripts/capture.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/three": "0.188.0",
+    "playwright-core": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

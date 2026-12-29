@@ -1,0 +1,28 @@
+clean-run: OK
+
+Environment: Windows 11 x64, PowerShell, Node v24.14.0, pnpm 9.15.4, Chrome 159 headless
+(SwiftShader). Clean copy path: a temporary directory outside the package, copied with
+robocopy while excluding node_modules and dist. Node_modules was reinstalled from the
+lockfile; dist was rebuilt from source.
+
+Steps and results:
+1. robocopy package -> clean/aervane-k65, excludes node_modules, dist, .git, tmp dirs   OK
+2. pnpm install --frozen-lockfile                                                     exit 0
+3. pnpm build                                                                         exit 0
+   dist/assets/index-Btu7D-oS.css   13.14 kB (3.70 kB gzip)
+   dist/assets/index-DDbvHiux.js   644.68 kB (163.49 kB gzip)
+4. pnpm test                                                                          exit 0
+   Test Files  3 passed (3)
+   Tests       19 passed (19)
+5. pnpm verify (clean copy, own loopback server)                                      exit 0
+   PASS=29 FAIL=0 MANUAL=3
+   MANUAL: V5 (legend readability, visual review), V6 (materials/lighting, visual
+   review), Q7 (clean-run self-reference; the clean copy has no clean-run log yet).
+   In the primary copy Q7 is PASS after this log is placed in docs/evidence.
+
+The clean-copy verify ran without console errors and with zero runtime external requests.
+The clean copy's own docs/evidence/verify.json records the 29 PASS / 3 MANUAL result.
+No source file was edited during the clean run; only generated node_modules, dist and
+the copy's evidence files were created.
+
+clean-run: OK

@@ -1,0 +1,15 @@
+
+> aervane-k65-reference@1.0.0 build <reference>
+> node scripts/sync-data.mjs && tsc --noEmit && vite build
+
+synced 3 data files (0 changed)
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 19 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   5.44 kB │ gzip:   2.39 kB
+dist/assets/index-Btu7D-oS.css   13.14 kB │ gzip:   3.70 kB
+dist/assets/index-DDbvHiux.js   644.68 kB │ gzip: 163.49 kB
+
+✓ built in 246ms

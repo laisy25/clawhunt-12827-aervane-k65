@@ -1,0 +1,173 @@
+{
+  "generatedAt": "2026-12-29T00:44:19.807Z",
+  "node": "v24.14.0",
+  "platform": "win32 x64",
+  "browserError": null,
+  "counts": {
+    "PASS": 30,
+    "FAIL": 0,
+    "MANUAL": 2
+  },
+  "items": [
+    {
+      "id": "P1",
+      "status": "PASS",
+      "detail": "21/21 required paths exist"
+    },
+    {
+      "id": "P2",
+      "status": "PASS",
+      "detail": "MIT=true CC-BY-4.0=true training=true modification=true redistribution=true"
+    },
+    {
+      "id": "P3",
+      "status": "PASS",
+      "detail": "forbidden assets=0 external URLs in src=0 disclosure=true"
+    },
+    {
+      "id": "P4",
+      "status": "PASS",
+      "detail": "provenance has disclosure=true; no real-commission claim=true"
+    },
+    {
+      "id": "P5",
+      "status": "PASS",
+      "detail": "16 input files hashed; public copies byte-identical; lockfile present"
+    },
+    {
+      "id": "P6",
+      "status": "PASS",
+      "detail": "product-showcase / 3D / hard; fictional mechanical keyboard; dedup note present"
+    },
+    {
+      "id": "V1",
+      "status": "PASS",
+      "detail": "bounds={\"left\":55.67390587414354,\"top\":286.9234924017086,\"right\":994.6660627180897,\"bottom\":662.0151269268565,\"width\":938.9921568439462,\"height\":375.0916345251479} stage=1040×900; margins L/R=55.7/45.3; widthRatio=0.903; heroBottom=281.3"
+    },
+    {
+      "id": "V2",
+      "status": "PASS",
+      "detail": "keyCount=68; legendCount=67"
+    },
+    {
+      "id": "V3",
+      "status": "PASS",
+      "detail": "graphite/aster:true graphite/summit:true lunar/aster:true lunar/summit:true abyss/aster:true abyss/summit:true"
+    },
+    {
+      "id": "V4",
+      "status": "PASS",
+      "detail": "layerY={\"bottom\":0,\"pcb\":0.38,\"plate\":0.58,\"gasket\":0.78,\"switches\":1.15,\"case\":1.75,\"keycaps\":2.45}; bounds={\"left\":37.27956948199057,\"top\":181.78383170475507,\"right\":1013.9065653884654,\"bottom\":662.0151269268565,\"width\":976.6269959064748,\"height\":480.23129522210144}; margins L/R=37.3/26.1"
+    },
+    {
+      "id": "V5",
+      "status": "MANUAL",
+      "detail": "visual review: inspect inputs/reference/hero-1440x900.png at 1:1 for ≥10 readable legends (ESC/ENTER/SHIFT included)"
+    },
+    {
+      "id": "V6",
+      "status": "MANUAL",
+      "detail": "visual review: inspect hero/exploded frames for anodized aluminium, matte PBT, orange gasket, switches/PCB, shadows and no z-fighting"
+    },
+    {
+      "id": "V7",
+      "status": "PASS",
+      "detail": "scrollWidth=390/390; stage=390×388.234375; bounds={\"left\":5.965884870289562,\"top\":102.69416899287269,\"right\":383.8293222248661,\"bottom\":302.42453755417506,\"width\":377.8634373545765,\"height\":199.73036856130238}; buttons=11"
+    },
+    {
+      "id": "F1",
+      "status": "PASS",
+      "detail": "azimuthDelta=0.494 rad; distanceChange=19.9%; resetDistanceError=0.00%; resetAzimuthError=0.000 rad"
+    },
+    {
+      "id": "F10",
+      "status": "PASS",
+      "detail": "fallbackVisible=true; stats={\"webgl\":false,\"colorway\":\"graphite\",\"switch\":\"aster\",\"price\":1299}; state={\"colorway\":\"abyss\",\"switchId\":\"aster\",\"exploded\":false,\"hotspot\":null,\"price\":1299}; price=¥1,299"
+    },
+    {
+      "id": "F11",
+      "status": "PASS",
+      "detail": "externalRequests=0; consoleErrors=0; pageErrors=0; cookie=\"\"; localStorage=0; sw=false"
+    },
+    {
+      "id": "F12",
+      "status": "PASS",
+      "detail": "price=¥1,500; statePrice=1500"
+    },
+    {
+      "id": "F2",
+      "status": "PASS",
+      "detail": "graphite:true lunar:true abyss:true"
+    },
+    {
+      "id": "F3",
+      "status": "PASS",
+      "detail": "aster:true price=¥1,299 summit:true price=¥1,399"
+    },
+    {
+      "id": "F4",
+      "status": "PASS",
+      "detail": "on aria=true label=合拢视图; final layerY={\"bottom\":0,\"pcb\":0.00022377308405999508,\"plate\":0.00034154839145999246,\"gasket\":0.0004593236988599899,\"switches\":0.000677208017549985,\"case\":0.0010305339397499772,\"keycaps\":0.0014427475156499683}; on-ok=true"
+    },
+    {
+      "id": "F5",
+      "status": "PASS",
+      "detail": "pinBox={\"x\":781,\"y\":556,\"width\":28,\"height\":28}; detail1=true/Gasket 悬浮结构; chipAria=true; pinActive=true; close=true; chipTitle=CNC 一体铝壳; escClosed=true"
+    },
+    {
+      "id": "F6",
+      "status": "PASS",
+      "detail": "deep={\"colorway\":\"abyss\",\"switchId\":\"summit\",\"exploded\":true,\"hotspot\":\"switch\",\"price\":1399}; search=?color=abyss&switch=summit&exploded=1&hotspot=switch; reload={\"colorway\":\"abyss\",\"switchId\":\"summit\",\"exploded\":true,\"hotspot\":\"switch\",\"price\":1399}; invalid={\"colorway\":\"graphite\",\"switchId\":\"aster\",\"exploded\":false,\"hotspot\":null,\"price\":1299}"
+    },
+    {
+      "id": "F7",
+      "status": "PASS",
+      "detail": "2→lunar; e→true; 3→abyss; 1→graphite; e again→false; R reset=true (moved distance 32.30); input-focused e ignored=true"
+    },
+    {
+      "id": "F8",
+      "status": "PASS",
+      "detail": "label=已复制; clipboardMatches=true; length=60"
+    },
+    {
+      "id": "F9",
+      "status": "PASS",
+      "detail": "fieldsets=2; legends=2; radios=3/2; price-live=polite; unlabeled=0/0; focusables=17; reduced explodeT=1"
+    },
+    {
+      "id": "Q1",
+      "status": "PASS",
+      "detail": "exit=0; tail:  Test Files  3 passed (3) |       Tests  19 passed (19) |    Start at  08:42:43 |    Duration  334ms (import 38%, transform 27%, tests 26%, worker 9%)"
+    },
+    {
+      "id": "Q2",
+      "status": "PASS",
+      "detail": "JS gzip 162353 B, CSS gzip 3690 B"
+    },
+    {
+      "id": "Q3",
+      "status": "PASS",
+      "detail": "keys=68, legends=67, layers=7, hotspots=4, colorways=3, switches=2"
+    },
+    {
+      "id": "Q4",
+      "status": "PASS",
+      "detail": "drawCalls=20; triangles=237136; geometries=14→14; textures=8→8"
+    },
+    {
+      "id": "Q5",
+      "status": "PASS",
+      "detail": "layerY={\"bottom\":0,\"pcb\":0.38,\"plate\":0.58,\"gasket\":0.78,\"switches\":1.15,\"case\":1.75,\"keycaps\":2.45}"
+    },
+    {
+      "id": "Q6",
+      "status": "PASS",
+      "detail": "68 keys; 5 rows × 16u; 0.14u gap; 7 layers; accent ids checked by unit tests"
+    },
+    {
+      "id": "Q7",
+      "status": "PASS",
+      "detail": "docs/evidence/clean-run.txt records a successful clean copy install/build/test/verify"
+    }
+  ]
+}

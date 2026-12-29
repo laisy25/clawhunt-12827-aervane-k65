@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="AERVANE K65 exploded stack diagram">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1c1e23" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8f8a7f"/>
+    </marker>
+  </defs>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#0c0d10" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="url(#grid)" stroke="none" stroke-width="1" />
+<text x="60" y="62" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="26" font-weight="600" fill="#f1ebdf" text-anchor="start" >AERVANE K65 / EXPLODED STACK</text>
+<text x="60" y="90" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#9d978b" text-anchor="start" >7 LAYERS · t = 1 · OFFSETS IN u · 1u = 19.05 mm</text>
+<text x="1540" y="62" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#9d978b" text-anchor="end" >DWG-02 · REV A · 2026-12</text>
+<text x="1540" y="88" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#9d978b" text-anchor="end" >ORIGINAL CONCEPT ASSET · CC BY 4.0</text>
+<line x1="1019.2" y1="380" x2="1019.2" y2="760" stroke="#2f3136" stroke-width="1" stroke-dasharray="4 8"/>
+<rect x="700" y="700" width="638.4" height="20" rx="8" fill="#3a3d44" stroke="#777469" stroke-width="1.2" />
+<text x="90" y="714" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#f1ebdf" text-anchor="start" >BOTTOM</text>
+<text x="210" y="714" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#b7b1a5" text-anchor="start" >下壳</text>
+<text x="360" y="714" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#e0a07d" text-anchor="start" >+0.00u</text>
+<line x1="440" y1="710" x2="688" y2="710" stroke="#3a3d44" stroke-width="1" />
+<circle cx="688" cy="710" r="2.5" fill="#8f8a7f"/>
+<text x="1356.4" y="714" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >0.0 mm</text>
+<rect x="700" y="656" width="638.4" height="7" rx="3.5" fill="#1d3b2c" stroke="#587d66" stroke-width="1.2" />
+<circle cx="730" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="766.15" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="802.3" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="838.45" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="874.6" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="910.75" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="946.9" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="983.05" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1019.2" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1055.35" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1091.5" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1127.65" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1163.8" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1199.95" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1236.1" cy="659.5" r="2.4" fill="#c9a55b"/>
+<circle cx="1272.25" cy="659.5" r="2.4" fill="#c9a55b"/>
+<text x="90" y="663.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#f1ebdf" text-anchor="start" >PCB</text>
+<text x="210" y="663.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#b7b1a5" text-anchor="start" >PCB</text>
+<text x="360" y="663.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#e0a07d" text-anchor="start" >+0.38u</text>
+<line x1="440" y1="659.5" x2="688" y2="659.5" stroke="#3a3d44" stroke-width="1" />
+<circle cx="688" cy="659.5" r="2.5" fill="#8f8a7f"/>
+<text x="1356.4" y="663.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >7.2 mm</text>
+<rect x="700" y="625" width="638.4" height="8" rx="4" fill="#585c63" stroke="#a7a292" stroke-width="1.2" />
+<text x="90" y="633" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#f1ebdf" text-anchor="start" >PLATE</text>
+<text x="210" y="633" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#b7b1a5" text-anchor="start" >定位板</text>
+<text x="360" y="633" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#e0a07d" text-anchor="start" >+0.58u</text>
+<line x1="440" y1="629" x2="688" y2="629" stroke="#3a3d44" stroke-width="1" />
+<circle cx="688" cy="629" r="2.5" fill="#8f8a7f"/>
+<text x="1356.4" y="633" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >11.0 mm</text>
+<rect x="700" y="597" width="638.4" height="6" rx="3" fill="#b96038" stroke="#e2885b" stroke-width="1.2" />
+<text x="90" y="604" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#f1ebdf" text-anchor="start" >GASKET</text>
+<text x="210" y="604" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#b7b1a5" text-anchor="start" >Gasket</text>
+<text x="360" y="604" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#e0a07d" text-anchor="start" >+0.78u</text>
+<line x1="440" y1="600" x2="688" y2="600" stroke="#3a3d44" stroke-width="1" />
+<circle cx="688" cy="600" r="2.5" fill="#8f8a7f"/>
+<text x="1356.4" y="604" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >14.9 mm</text>
+<rect x="700" y="521.5" width="638.4" height="26" rx="8" fill="#b9b4a7" stroke="#e6dfd1" stroke-width="1.2" />
+<rect x="726" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="762.65" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="799.3" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="835.95" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="872.6" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="909.25" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="945.9" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="982.55" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1019.2" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1055.85" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1092.5" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1129.15" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1165.8" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1202.45" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1239.1" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<rect x="1275.75" y="527.5" width="8" height="14" rx="1" fill="#e2683c" stroke="none" stroke-width="1" />
+<text x="90" y="538.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#f1ebdf" text-anchor="start" >SWITCHES</text>
+<text x="210" y="538.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#b7b1a5" text-anchor="start" >轴体</text>
+<text x="360" y="538.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#e0a07d" text-anchor="start" >+1.15u</text>
+<line x1="440" y1="534.5" x2="688" y2="534.5" stroke="#3a3d44" stroke-width="1" />
+<circle cx="688" cy="534.5" r="2.5" fill="#8f8a7f"/>
+<text x="1356.4" y="538.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >21.9 mm</text>
+<rect x="700" y="433.5" width="638.4" height="24" rx="8" fill="#2b2d32" stroke="#777469" stroke-width="1.2" />
+<text x="90" y="449.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#f1ebdf" text-anchor="start" >CASE</text>
+<text x="210" y="449.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#b7b1a5" text-anchor="start" >上壳</text>
+<text x="360" y="449.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#e0a07d" text-anchor="start" >+1.75u</text>
+<line x1="440" y1="445.5" x2="688" y2="445.5" stroke="#3a3d44" stroke-width="1" />
+<circle cx="688" cy="445.5" r="2.5" fill="#8f8a7f"/>
+<text x="1356.4" y="449.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >33.3 mm</text>
+<rect x="700" y="324.5" width="638.4" height="28" rx="8" fill="#1b1c20" stroke="#777469" stroke-width="1.2" />
+<line x1="720" y1="328.5" x2="720" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="757.4" y1="328.5" x2="757.4" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="794.8" y1="328.5" x2="794.8" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="832.2" y1="328.5" x2="832.2" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="869.6" y1="328.5" x2="869.6" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="907" y1="328.5" x2="907" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="944.4" y1="328.5" x2="944.4" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="981.8" y1="328.5" x2="981.8" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1019.2" y1="328.5" x2="1019.2" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1056.6" y1="328.5" x2="1056.6" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1094" y1="328.5" x2="1094" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1131.4" y1="328.5" x2="1131.4" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1168.8" y1="328.5" x2="1168.8" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1206.2" y1="328.5" x2="1206.2" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1243.6" y1="328.5" x2="1243.6" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<line x1="1281" y1="328.5" x2="1281" y2="348.5" stroke="#5f5b53" stroke-width="1" />
+<text x="90" y="342.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#f1ebdf" text-anchor="start" >KEYCAPS</text>
+<text x="210" y="342.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#b7b1a5" text-anchor="start" >键帽</text>
+<text x="360" y="342.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#e0a07d" text-anchor="start" >+2.45u</text>
+<line x1="440" y1="338.5" x2="688" y2="338.5" stroke="#3a3d44" stroke-width="1" />
+<circle cx="688" cy="338.5" r="2.5" fill="#8f8a7f"/>
+<text x="1356.4" y="342.5" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >46.7 mm</text>
+<rect x="60" y="150" width="260" height="180" rx="6" fill="#111216" stroke="#2c2e33" stroke-width="1" />
+<text x="80" y="178" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#f1ebdf" text-anchor="start" >t = 0 / CLOSED</text>
+<rect x="86" y="295" width="150" height="6" rx="2" fill="#3a3d44" stroke="#777469" stroke-width="0.8" />
+<rect x="87.52" y="284" width="144" height="6" rx="2" fill="#1d3b2c" stroke="#587d66" stroke-width="0.8" />
+<rect x="88.32" y="273" width="138" height="6" rx="2" fill="#585c63" stroke="#a7a292" stroke-width="0.8" />
+<rect x="89.12" y="262" width="132" height="6" rx="2" fill="#b96038" stroke="#e2885b" stroke-width="0.8" />
+<rect x="90.6" y="251" width="126" height="6" rx="2" fill="#b9b4a7" stroke="#e6dfd1" stroke-width="0.8" />
+<rect x="93" y="240" width="120" height="6" rx="2" fill="#2b2d32" stroke="#777469" stroke-width="0.8" />
+<rect x="95.8" y="229" width="114" height="6" rx="2" fill="#1b1c20" stroke="#777469" stroke-width="0.8" />
+<text x="80" y="318" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >all offsets × 0</text>
+<text x="60" y="848" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="400" fill="#9d978b" text-anchor="start" >Layer order is bottom → keycaps; see inputs/data/layers.json for the machine-readable table.</text>
+<rect x="1140" y="756" width="400" height="110" rx="6" fill="#111216" stroke="#2c2e33" stroke-width="1" />
+<text x="1160" y="784" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="16" font-weight="600" fill="#f1ebdf" text-anchor="start" >AERVANE / K65</text>
+<text x="1160" y="806" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#9d978b" text-anchor="start" >EXPLODED ASSEMBLY / 7 LAYERS</text>
+<line x1="1160" y1="818" x2="1520" y2="818" stroke="#2c2e33" stroke-width="1" />
+<text x="1160" y="839" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#9d978b" text-anchor="start" >the only moving value is t ∈ [0, 1]</text>
+<text x="1160" y="858" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#c88666" text-anchor="start" >FICTIONAL CONCEPT PRODUCT — NOT FOR SALE</text>
+</svg>

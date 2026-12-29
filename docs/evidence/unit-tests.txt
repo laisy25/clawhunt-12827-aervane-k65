@@ -1,0 +1,18 @@
+
+> aervane-k65-reference@1.0.0 test <reference>
+> node scripts/sync-data.mjs && vitest run
+
+synced 3 data files (0 changed)
+
+ RUN  v5.1.2 <reference>
+
+ ✓ tests/config.test.ts (6 tests) 22ms
+ ✓ tests/layout.test.ts (5 tests) 11ms
+ ✓ tests/data.test.ts (8 tests) 12ms
+
+ Test Files  3 passed (3)
+      Tests  19 passed (19)
+   Start at  08:42:43
+   Duration  334ms (import 38%, transform 27%, tests 26%, worker 9%)
+
+

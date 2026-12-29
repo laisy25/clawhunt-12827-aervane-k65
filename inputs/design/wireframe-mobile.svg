@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img" aria-label="AERVANE K65 mobile wireframe">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1c1e23" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8f8a7f"/>
+    </marker>
+  </defs>
+<rect x="0" y="0" width="800" height="900" rx="0" fill="#0c0d10" stroke="none" stroke-width="1" />
+<text x="40" y="54" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="22" font-weight="600" fill="#f1ebdf" text-anchor="start" >AERVANE K65 / MOBILE WIREFRAME</text>
+<text x="40" y="80" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#9d978b" text-anchor="start" >390 × 844 · STAGE ≈ 52vh · PANEL SCROLLS</text>
+<rect x="40" y="110" width="280" height="740" rx="14" fill="#111216" stroke="#3a3d44" stroke-width="1.2" />
+<rect x="40" y="110" width="280" height="380" rx="14" fill="#15161a" stroke="#3a3d44" stroke-width="1" />
+<text x="60" y="146" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#f1ebdf" text-anchor="start" >AERVANE</text>
+<text x="60" y="220" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="300" fill="#f1ebdf" text-anchor="start" >K65</text>
+<text x="60" y="250" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#9d978b" text-anchor="start" >65% / 68 KEYS</text>
+<rect x="60" y="280" width="240" height="130" rx="2" fill="none" stroke="#5b574e" stroke-width="1" stroke-dasharray="7 5"/>
+<text x="180" y="340" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="500" fill="#b7b1a5" text-anchor="middle" >3D PRODUCT</text>
+<text x="180" y="360" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="400" fill="#79756b" text-anchor="middle" >full-width, touch orbit</text>
+<text x="60" y="450" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >hotspot pins scale 0.85</text>
+<text x="60" y="470" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >hint hidden at &lt; 600 px</text>
+<text x="60" y="520" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#e0a07d" text-anchor="start" >PANEL</text>
+<rect x="60" y="540" width="240" height="36" rx="3" fill="none" stroke="#2f3136" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="72" y="562" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >1. price / title</text>
+<rect x="60" y="584" width="240" height="36" rx="3" fill="none" stroke="#2f3136" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="72" y="606" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >2. colorway chips</text>
+<rect x="60" y="628" width="240" height="36" rx="3" fill="none" stroke="#2f3136" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="72" y="650" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >3. switch chips</text>
+<rect x="60" y="672" width="240" height="36" rx="3" fill="none" stroke="#2f3136" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="72" y="694" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >4. exploded + hotspots</text>
+<rect x="60" y="716" width="240" height="36" rx="3" fill="none" stroke="#2f3136" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="72" y="738" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >5. spec grid (2 cols)</text>
+<rect x="60" y="760" width="240" height="36" rx="3" fill="none" stroke="#2f3136" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="72" y="782" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#8f8a7f" text-anchor="start" >6. copy · reset · disclosure</text>
+<text x="40" y="890" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11" font-weight="400" fill="#6f6b62" text-anchor="start" >No horizontal overflow. All controls meet 44 px touch targets.</text>
+<text x="380" y="160" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#e0a07d" text-anchor="start" >STAGE</text>
+<text x="380" y="180" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#9d978b" text-anchor="start" >canvas fills 390px width; aspect ~0.83</text>
+<text x="380" y="230" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#e0a07d" text-anchor="start" >CAMERA</text>
+<text x="380" y="250" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#9d978b" text-anchor="start" >tighter FOV 34; product fits width</text>
+<text x="380" y="300" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#e0a07d" text-anchor="start" >PANEL</text>
+<text x="380" y="320" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#9d978b" text-anchor="start" >one column; overflow-y auto</text>
+<text x="380" y="370" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#e0a07d" text-anchor="start" >TARGETS</text>
+<text x="380" y="390" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#9d978b" text-anchor="start" >44px min-height for chips/buttons</text>
+<text x="380" y="440" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#e0a07d" text-anchor="start" >COPY</text>
+<text x="380" y="460" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#9d978b" text-anchor="start" >short lines; no fixed-width text</text>
+</svg>

@@ -1,0 +1,115 @@
+{
+  "id": "aervane-k65",
+  "brand": "AERVANE",
+  "model": "K65",
+  "concept": "CONCEPT 065",
+  "year": 2026,
+  "currency": "CNY",
+  "currencySymbol": "¥",
+  "basePrice": 1299,
+  "disclosure": "虚构概念产品，非在售商品；品牌、型号、价格与参数均为本题原创设定。",
+  "colorways": [
+    {
+      "id": "graphite",
+      "name": "石墨",
+      "en": "GRAPHITE",
+      "case": "#2a2c31",
+      "keycap": "#1a1b1e",
+      "modifier": "#232529",
+      "accent": "#e2683c",
+      "caseName": "喷砂石墨铝"
+    },
+    {
+      "id": "lunar",
+      "name": "月岩",
+      "en": "LUNAR",
+      "case": "#c9c5b8",
+      "keycap": "#2a2b2e",
+      "modifier": "#34363a",
+      "accent": "#e2683c",
+      "caseName": "阳极月岩银"
+    },
+    {
+      "id": "abyss",
+      "name": "深海",
+      "en": "ABYSS",
+      "case": "#1b2a39",
+      "keycap": "#151d26",
+      "modifier": "#1f2a36",
+      "accent": "#e2683c",
+      "caseName": "阳极深海蓝"
+    }
+  ],
+  "switches": [
+    {
+      "id": "aster",
+      "name": "ASTER",
+      "type": "线性",
+      "force": 45,
+      "preTravel": 2.0,
+      "totalTravel": 3.6,
+      "priceDelta": 0,
+      "color": "#e2683c",
+      "description": "直上直下，回弹干净；适合快速输入与长时间打字。"
+    },
+    {
+      "id": "summit",
+      "name": "SUMMIT",
+      "type": "段落",
+      "force": 55,
+      "preTravel": 2.0,
+      "totalTravel": 3.8,
+      "priceDelta": 100,
+      "color": "#7aa58f",
+      "description": "在 2.0 mm 处给出清晰段落，确认感更强；适合喜欢节奏感的输入。"
+    }
+  ],
+  "specs": {
+    "keys": 68,
+    "layout": "65%",
+    "case": "CNC 6063 铝合金",
+    "dimensions": "320 × 111 × 28 mm",
+    "weight": 780,
+    "mount": "Gasket 悬浮结构",
+    "keycaps": "PBT 双色注塑",
+    "polling": 1000,
+    "interface": "USB-C / 可拆卸",
+    "hotswap": "5 脚 / 南北向",
+    "backlight": "无背光",
+    "plate": "1.5 mm 阳极铝定位板"
+  },
+  "hotspots": [
+    {
+      "id": "case",
+      "index": 1,
+      "part": "case",
+      "title": "CNC 一体铝壳",
+      "body": "6063 铝合金整块铣削，喷砂后阳极氧化；外壳壁厚 2.4 mm，边缘 R6 圆角。",
+      "anchor": [-7.9, 1.05, 2.2]
+    },
+    {
+      "id": "gasket",
+      "index": 2,
+      "part": "gasket",
+      "title": "Gasket 悬浮结构",
+      "body": "硅胶垫条夹在定位板与上盖之间；敲击时允许内胆轻微下沉，回弹更柔和，并抑制腔体共振。",
+      "anchor": [6.0, 1.0, 2.6]
+    },
+    {
+      "id": "switch",
+      "index": 3,
+      "part": "switch",
+      "title": "五脚热插拔轴座",
+      "body": "支持 3/5 脚轴体，南北向轴座；单键独立开孔，无需拆焊即可更换轴体。",
+      "anchor": [4.5, 1.4, 0.2]
+    },
+    {
+      "id": "keycap",
+      "index": 4,
+      "part": "keycap",
+      "title": "PBT 双色注塑键帽",
+      "body": "1.5 mm 壁厚与细磨砂表面；字符与帽体一体成型，长期使用不易打油。",
+      "anchor": [-2.4, 1.5, -2.0]
+    }
+  ]
+}

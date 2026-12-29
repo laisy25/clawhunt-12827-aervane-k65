@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-12-29T00:33:20.539Z",
+  "node": "v24.14.0",
+  "shots": [
+    {
+      "file": "hero-1440x900.png",
+      "url": "http://127.0.0.1:49354/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "state": {
+        "colorway": "graphite",
+        "switchId": "aster",
+        "exploded": false,
+        "hotspot": null,
+        "price": 1299
+      },
+      "stats": {
+        "webgl": true,
+        "drawCalls": 20,
+        "triangles": 237136,
+        "keyCount": 68,
+        "legendCount": 67,
+        "layerY": {
+          "bottom": 0,
+          "pcb": 0,
+          "plate": 0,
+          "gasket": 0,
+          "switches": 0,
+          "case": 0,
+          "keycaps": 0
+        },
+        "palette": {
+          "case": "#2a2c31",
+          "keycap": "#1a1b1e",
+          "modifier": "#232529",
+          "accent": "#e2683c",
+          "stem": "#e2683c"
+        },
+        "camera": {
+          "position": [
+            10.374407867766083,
+            16.83001229338451,
+            25.936019669415213
+          ],
+          "target": [
+            0,
+            0.62,
+            0
+          ],
+          "distance": 32.29659352703837,
+          "fov": 30,
+          "aspect": 1.1555555555555554
+        },
+        "canvas": {
+          "width": 1040,
+          "height": 900,
+          "cssWidth": 1040,
+          "cssHeight": 900,
+          "pixelRatio": 1
+        },
+        "explodeT": 0,
+        "explodeTarget": 0,
+        "reducedMotion": false,
+        "geometries": 14,
+        "textures": 8,
+        "state": {
+          "colorway": "graphite",
+          "switchId": "aster",
+          "exploded": false,
+          "hotspot": null
+        },
+        "price": 1299
+      },
+      "bounds": {
+        "left": 55.67390587414354,
+        "top": 286.9234924017086,
+        "right": 994.6660627180897,
+        "bottom": 662.0151269268565,
+        "width": 938.9921568439462,
+        "height": 375.0916345251479
+      },
+      "stage": {
+        "width": 1040,
+        "height": 900
+      }
+    },
+    {
+      "file": "lunar-1440x900.png",
+      "url": "http://127.0.0.1:49354/?color=lunar&switch=summit",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "state": {
+        "colorway": "lunar",
+        "switchId": "summit",
+        "exploded": false,
+        "hotspot": null,
+        "price": 1399
+      },
+      "stats": {
+        "webgl": true,
+        "drawCalls": 20,
+        "triangles": 237136,
+        "keyCount": 68,
+        "legendCount": 67,
+        "layerY": {
+          "bottom": 0,
+          "pcb": 0,
+          "plate": 0,
+          "gasket": 0,
+          "switches": 0,
+          "case": 0,
+          "keycaps": 0
+        },
+        "palette": {
+          "case": "#c9c5b8",
+          "keycap": "#2a2b2e",
+          "modifier": "#34363a",
+          "accent": "#e2683c",
+          "stem": "#7aa58f"
+        },
+        "camera": {
+          "position": [
+            10.374407867766083,
+            16.83001229338451,
+            25.936019669415213
+          ],
+          "target": [
+            0,
+            0.62,
+            0
+          ],
+          "distance": 32.29659352703837,
+          "fov": 30,
+          "aspect": 1.1555555555555554
+        },
+        "canvas": {
+          "width": 1040,
+          "height": 900,
+          "cssWidth": 1040,
+          "cssHeight": 900,
+          "pixelRatio": 1
+        },
+        "explodeT": 0,
+        "explodeTarget": 0,
+        "reducedMotion": false,
+        "geometries": 14,
+        "textures": 8,
+        "state": {
+          "colorway": "lunar",
+          "switchId": "summit",
+          "exploded": false,
+          "hotspot": null
+        },
+        "price": 1399
+      },
+      "bounds": {
+        "left": 55.67390587414354,
+        "top": 286.9234924017086,
+        "right": 994.6660627180897,
+        "bottom": 662.0151269268565,
+        "width": 938.9921568439462,
+        "height": 375.0916345251479
+      },
+      "stage": {
+        "width": 1040,
+        "height": 900
+      }
+    },
+    {
+      "file": "abyss-1440x900.png",
+      "url": "http://127.0.0.1:49354/?color=abyss&switch=aster",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "state": {
+        "colorway": "abyss",
+        "switchId": "aster",
+        "exploded": false,
+        "hotspot": null,
+        "price": 1299
+      },
+      "stats": {
+        "webgl": true,
+        "drawCalls": 20,
+        "triangles": 237136,
+        "keyCount": 68,
+        "legendCount": 67,
+        "layerY": {
+          "bottom": 0,
+          "pcb": 0,
+          "plate": 0,
+          "gasket": 0,
+          "switches": 0,
+          "case": 0,
+          "keycaps": 0
+        },
+        "palette": {
+          "case": "#1b2a39",
+          "keycap": "#151d26",
+          "modifier": "#1f2a36",
+          "accent": "#e2683c",
+          "stem": "#e2683c"
+        },
+        "camera": {
+          "position": [
+            10.374407867766083,
+            16.83001229338451,
+            25.936019669415213
+          ],
+          "target": [
+            0,
+            0.62,
+            0
+          ],
+          "distance": 32.29659352703837,
+          "fov": 30,
+          "aspect": 1.1555555555555554
+        },
+        "canvas": {
+          "width": 1040,
+          "height": 900,
+          "cssWidth": 1040,
+          "cssHeight": 900,
+          "pixelRatio": 1
+        },
+        "explodeT": 0,
+        "explodeTarget": 0,
+        "reducedMotion": false,
+        "geometries": 14,
+        "textures": 8,
+        "state": {
+          "colorway": "abyss",
+          "switchId": "aster",
+          "exploded": false,
+          "hotspot": null
+        },
+        "price": 1299
+      },
+      "bounds": {
+        "left": 55.67390587414354,
+        "top": 286.9234924017086,
+        "right": 994.6660627180897,
+        "bottom": 662.0151269268565,
+        "width": 938.9921568439462,
+        "height": 375.0916345251479
+      },
+      "stage": {
+        "width": 1040,
+        "height": 900
+      }
+    },
+    {
+      "file": "exploded-1440x900.png",
+      "url": "http://127.0.0.1:49354/?color=lunar&switch=summit&exploded=1&hotspot=gasket",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "state": {
+        "colorway": "lunar",
+        "switchId": "summit",
+        "exploded": true,
+        "hotspot": "gasket",
+        "price": 1399
+      },
+      "stats": {
+        "webgl": true,
+        "drawCalls": 20,
+        "triangles": 237136,
+        "keyCount": 68,
+        "legendCount": 67,
+        "layerY": {
+          "bottom": 0,
+          "pcb": 0.38,
+          "plate": 0.58,
+          "gasket": 0.78,
+          "switches": 1.15,
+          "case": 1.75,
+          "keycaps": 2.45
+        },
+        "palette": {
+          "case": "#c9c5b8",
+          "keycap": "#2a2b2e",
+          "modifier": "#34363a",
+          "accent": "#e2683c",
+          "stem": "#7aa58f"
+        },
+        "camera": {
+          "position": [
+            10.374407867766083,
+            16.83001229338451,
+            25.936019669415213
+          ],
+          "target": [
+            0,
+            0.62,
+            0
+          ],
+          "distance": 32.29659352703837,
+          "fov": 30,
+          "aspect": 1.1555555555555554
+        },
+        "canvas": {
+          "width": 1040,
+          "height": 900,
+          "cssWidth": 1040,
+          "cssHeight": 900,
+          "pixelRatio": 1
+        },
+        "explodeT": 1,
+        "explodeTarget": 1,
+        "reducedMotion": false,
+        "geometries": 14,
+        "textures": 8,
+        "state": {
+          "colorway": "lunar",
+          "switchId": "summit",
+          "exploded": true,
+          "hotspot": "gasket"
+        },
+        "price": 1399
+      },
+      "bounds": {
+        "left": 37.27956948199057,
+        "top": 181.78383170475507,
+        "right": 1013.9065653884654,
+        "bottom": 662.0151269268565,
+        "width": 976.6269959064748,
+        "height": 480.23129522210144
+      },
+      "stage": {
+        "width": 1040,
+        "height": 900
+      }
+    },
+    {
+      "file": "mobile-390x844.png",
+      "url": "http://127.0.0.1:49354/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": true,
+      "state": {
+        "colorway": "graphite",
+        "switchId": "aster",
+        "exploded": false,
+        "hotspot": null,
+        "price": 1299
+      },
+      "stats": {
+        "webgl": true,
+        "drawCalls": 20,
+        "triangles": 237136,
+        "keyCount": 68,
+        "legendCount": 67,
+        "layerY": {
+          "bottom": 0,
+          "pcb": 0,
+          "plate": 0,
+          "gasket": 0,
+          "switches": 0,
+          "case": 0,
+          "keycaps": 0
+        },
+        "palette": {
+          "case": "#2a2c31",
+          "keycap": "#1a1b1e",
+          "modifier": "#232529",
+          "accent": "#e2683c",
+          "stem": "#e2683c"
+        },
+        "camera": {
+          "position": [
+            6.164699668867379,
+            24.66232870858277,
+            17.877629039715387
+          ],
+          "target": [
+            0,
+            0.62,
+            0
+          ],
+          "distance": 30.58834274393681,
+          "fov": 34,
+          "aspect": 1.0051546391752577
+        },
+        "canvas": {
+          "width": 390,
+          "height": 388,
+          "cssWidth": 390,
+          "cssHeight": 388,
+          "pixelRatio": 1
+        },
+        "explodeT": 0,
+        "explodeTarget": 0,
+        "reducedMotion": false,
+        "geometries": 14,
+        "textures": 8,
+        "state": {
+          "colorway": "graphite",
+          "switchId": "aster",
+          "exploded": false,
+          "hotspot": null
+        },
+        "price": 1299
+      },
+      "bounds": {
+        "left": 5.9658848702895835,
+        "top": 102.69416899287265,
+        "right": 383.82932222486613,
+        "bottom": 302.424537554175,
+        "width": 377.86343735457655,
+        "height": 199.73036856130236
+      },
+      "stage": {
+        "width": 390,
+        "height": 388.234375
+      }
+    }
+  ]
+}
