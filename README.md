@@ -85,6 +85,7 @@ pnpm verify            # 自动项 + 证据，写入 ../docs/evidence/verify.jso
   （`LICENSE-ASSETS.md`）。
 - `AUTHORIZATION.md` 明确许可复制、AI 模型训练/评测、修改、衍生与再分发（含商业用途）。
 - 第三方依赖：three.js 0.188.0（MIT）、Vite 8.4.6（MIT）、TypeScript 7.1.2（Apache-2.0）、
-  Vitest 5.1.2（MIT）、playwright-core 1.66.1（Apache-2.0）；未随仓 vendor，详见
+  Vitest 5.1.2（MIT）、playwright-core 1.66.1（Apache-2.0）；源码依赖由 pnpm 安装，
+  `reference/dist/` 的构建产物打包了 three.js（MIT）；许可证与角色见
   `THIRD_PARTY_NOTICES.md`。
 - 无真实品牌/客户/个人信息/生产数据/凭证；所有视觉内容为程序化生成或本题原创 SVG/PNG。

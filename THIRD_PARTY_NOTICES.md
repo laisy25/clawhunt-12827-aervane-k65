@@ -1,8 +1,9 @@
 # Third-party notices
 
 This package installs its dependencies with `pnpm` from the public npm registry. The
-dependencies are **not vendored** in the repository. The versions are pinned in
-`reference/package.json` and `reference/pnpm-lock.yaml`.
+dependencies are **not vendored as source packages**. The production bundle in
+`reference/dist/` includes three.js and compiled app code under their licences. The
+versions are pinned in `reference/package.json` and `reference/pnpm-lock.yaml`.
 
 | Package | Version | Licence | Role |
 | --- | --- | --- | --- |

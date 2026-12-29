@@ -2,8 +2,8 @@
 
 **AERVANE K65** is a fictional concept product created for a Visual Coding data item:
 a **product showcase · 3D scene · hard** task about a compact 65% mechanical keyboard.
-Everything in this repository was authored for this item. It is **not** a de-identified
-real commission and is **not** a copy of a real product. 品牌、型号、价格与参数均为虚构。
+All original material in this repository was created for this item. It is **not** a
+de-identified real commission and is **not** a copy of a real product. 品牌、型号、价格与参数均为虚构。
 
 ## What was made, and by whom
 

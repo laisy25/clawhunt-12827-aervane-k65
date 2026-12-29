@@ -26,8 +26,9 @@ Licence mapping:
   reference frames, rubric, documentation and evidence**: **CC BY 4.0** — see
   `LICENSE-ASSETS.md`.
 - **three.js 0.188.0**, Vite, TypeScript, Vitest and playwright-core are dependencies
-  under their own licences; see `THIRD_PARTY_NOTICES.md`. They are installed by the
-  package manager, not vendored.
+  under their own licences; see `THIRD_PARTY_NOTICES.md`. Source dependencies are
+  installed by the package manager; `reference/dist/` bundles three.js under its MIT
+  licence.
 - **Test-time browsers and system fonts** are not part of the package and remain under
   their own licences; their use for running the checks does not alter the licence of
   the study.
